@@ -142,9 +142,9 @@ COPY --from=builder --chown=0:0 --chmod=755 /lava/build/* /bin/
 ENV HOME /lava
 WORKDIR $HOME
 
-COPY docker/entrypoint.sh /
-COPY docker/start_node.sh start_node.sh
-COPY docker/start_portal.sh start_portal.sh
+#COPY docker/entrypoint.sh /
+#COPY docker/start_node.sh start_node.sh
+#COPY docker/start_portal.sh start_portal.sh
 
 COPY --from=builder --chown=0:0 --chmod=755 /tmp/ip2asn-v4.tsv ./config/badge/ip2asn-v4.tsv
 COPY --from=builder --chown=0:0 --chmod=755 /tmp/countries.csv ./config/badge/countries.csv
